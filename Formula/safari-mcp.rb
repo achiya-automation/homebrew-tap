@@ -1,12 +1,12 @@
 class SafariMcp < Formula
   desc "Safari browser automation for AI agents via Model Context Protocol"
   homepage "https://github.com/achiya-automation/safari-mcp"
-  url "https://registry.npmjs.org/safari-mcp/-/safari-mcp-2.3.0.tgz"
-  sha256 "73870e045204cffab96e8d99a617abe18e538226f423a82b9e6ebc699b5e1ab9"
+  url "https://registry.npmjs.org/safari-mcp/-/safari-mcp-2.24.2.tgz"
+  sha256 "16594a464896398aa49a591cb2594cacdd5b80c05142faad66285cad3e36a18f"
   license "MIT"
 
-  depends_on "node"
   depends_on :macos
+  depends_on "node"
 
   def install
     system "npm", "install", *std_npm_args
